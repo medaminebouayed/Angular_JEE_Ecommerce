@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce</title>
+    <link rel="stylesheet" href="./home.component.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Rubik:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <app-navbar></app-navbar>
+    <!------------------------------------------------ Main Content ------------------------------------------->
+    <!---------------------------------------------------- Slider --------------------------------------------->
+    <div class="main">
+        <div>
+            <div #splide1 class="splide">
+                <div class="splide__track">
+                  <ul class="splide__list">
+                    <!-- Your slides go here -->
+                    <li class="splide__slide">
+                        <img src="https://res.cloudinary.com/dcmjyswyf/image/upload/v1696580192/Images/laptop_a5vzos.webp" width="100%" height="600px" />
+                    </li>
+                    <li class="splide__slide">
+                        <img src="https://res.cloudinary.com/dcmjyswyf/image/upload/v1696580192/Images/casque_oftm2h.jpg" width="100%" height="600px">
+                    </li>
+                    <li class="splide__slide">
+                        <img src="https://res.cloudinary.com/dcmjyswyf/image/upload/v1696580204/Images/nexg-n70_oqnry8.jpg" width="100%" height="600px">
+                    </li>
+                    <!-- Add more slides as needed -->
+                  </ul>
+                </div>
+            </div>
+            <div class="shop-categories-list">
+                <ul style="padding-left: 16px;">
+                    <li class="d-flex">
+                        <span class="material-symbols-outlined">local_fire_department</span>
+                        <p>Hot Deals !</p>
+                    </li>
+                    <li class="d-flex">
+                        <span class="material-symbols-outlined">star</span>
+                        <p>Special Offer</p>
+                    </li>
+                    <li class="d-flex">
+                        <span class="material-symbols-outlined">smartphone</span>
+                        <p>Electronics</p>
+                    </li>
+                    <li class="d-flex">
+                        <span class="material-symbols-outlined">stadia_controller</span>
+                        <p>Cameras &amp; Photos</p>
+                    </li>
+                    <li class="d-flex">
+                        <span class="material-symbols-outlined">headphones</span>
+                        <p>Smartwatches &amp; Fitness</p>
+                    </li>
+                    <li class="d-flex">
+                        <span class="material-symbols-outlined">laptop_chromebook</span>
+                        <p>Computers &amp; Laptops</p>
+                    </li>
+                    <li class="d-flex">
+                        <span class="material-symbols-outlined">tablet_mac</span>
+                        <p>Phones &amp; Tablets</p>
+                    </li>
+                    <li class="d-flex">
+                        <span class="material-symbols-outlined">desktop_windows</span>
+                        <p>Telivision &amp; Videos</p>
+                    </li>
+                </ul>
+            </div>
+            <div class="product-show-section container">
+                <h3 style="text-align: center;">Hot Deals !</h3>
+                <div #splide2 class="splide">
+                    <div class="splide__track">
+                      <ul class="splide__list" style="gap: 20px;">       
+                        <li class="splide__slide" *ngFor="let product of productsList">
+                            <div class="product">
+                                <div class="product-show" style="position: relative;">
+                                    <img src="{{product.imgPath}}" width="228px" height="228px" alt="">
+                                    <p class="discount-text">20% OFF</p>
+                                    <span class="material-symbols-outlined">favorite</span>
+                                    <p class="quick-view">Quick View</p>
+                                </div>
+                                <div class="product-info">
+                                    <p class="product-category">Home Appliances</p>
+                                    <p class="product-name">{{product.name}}</p>
+                                    <div class="satisfaction">
+                                        <span class="material-symbols-outlined">star</span>
+                                        <span class="material-symbols-outlined">star</span>
+                                        <span class="material-symbols-outlined">star</span>
+                                        <span class="material-symbols-outlined">star</span>
+                                        <span class="material-symbols-outlined">star</span>
+                                    </div>
+                                    <div class="price d-flex">
+                                        <div class="current">
+                                            <p>${{product.price}}</p>
+                                        </div>
+                                        <div class="discount">
+                                            <p>${{product.price}}</p>
+                                        </div>
+                                        <span class="material-symbols-outlined" style="cursor: pointer;" (click)="addToUserCart(user.id,product.id)">shopping_cart</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                      </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="product-show-section">
+                <h3 style="text-align: center;">Featured Products</h3>
+                <ul class="wrapper" style="list-style: none; margin-left: 60px;">
+                <!-- Your slides go here -->
+                <li *ngFor="let product of productsList">
+                    <div class="product">
+                        <div class="product-show" style="position: relative;">
+                            <img src="{{product.imgPath}}" width="228px" height="228px" alt="">
+                            <p class="discount-text">20% OFF</p>
+                            <span class="material-symbols-outlined">favorite</span>
+                            <p class="quick-view">Quick View</p>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">Home Appliances</p>
+                            <p class="product-name">{{product.name}}</p>
+                            <div class="satisfaction">
+                                <span class="material-symbols-outlined">star</span>
+                                <span class="material-symbols-outlined">star</span>
+                                <span class="material-symbols-outlined">star</span>
+                                <span class="material-symbols-outlined">star</span>
+                                <span class="material-symbols-outlined">star</span>
+                            </div>
+                            <div class="price d-flex">
+                                <div class="current">
+                                    <p>${{product.price}}</p>
+                                </div>
+                                <div class="discount">
+                                    <p>${{product.price + 10}}</p>
+                                </div>
+                                <span class="material-symbols-outlined">shopping_cart</span>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+<app-footer></app-footer>
+</html>

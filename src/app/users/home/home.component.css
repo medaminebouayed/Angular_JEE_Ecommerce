@@ -1,0 +1,122 @@
+@import "bootstrap/dist/css/bootstrap.min.css"; 
+@import '@splidejs/splide/dist/css/splide.min.css';
+body {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    overflow-x: hidden;
+}
+/******************* main ******************/
+.shop-categories-list {
+    position: absolute;
+    top: 0;
+    background-color: white;
+    border: 1px solid lightgrey;
+    margin-left: 292px;
+    margin-top: 170px;
+    width: 260px;
+}
+.shop-categories-list > ul {
+    padding-top: 30px;
+}
+.shop-categories-list > ul > li {
+    gap: 20px;
+    padding-bottom: 10px;
+}
+.product-show-section {
+    padding-top: 40px;
+}
+.product-show-section .wrapper {
+    margin-top: 40px;
+}
+.product-show-section .product {
+    border : 1px solid lightgray ;
+    height: 460px;
+    width: 280px;
+}
+.product-show-section .wrapper {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    padding-left: 0;
+    width: 1500px;
+    gap: 20px;
+}
+.product-show-section .product .product-show :where(:not(:first-child)) {
+    position: absolute;
+}
+.product-show-section .product .product-show .discount-text {
+    background-color: red;
+    color: white;
+    width: 60px;
+    top: 0;
+    margin-top: 2vh;
+    margin-left: 1vh;
+    font-size: 12px;
+    padding: 4px;
+}
+.product-show-section .product .product-show >img {
+    width: 100%;
+    object-fit:initial;
+}
+.product-show-section .product .product-show > span {
+   margin-top: 16px;
+   position: absolute;
+   top: 0;
+   right: 0;
+   margin-right: 10px;
+   background-color: white;
+   border-radius: 50%;
+   padding: 4px;
+}
+.product-show-section .product .product-show > .quick-view {
+    background-color: #1558E5;
+    color: white;
+    width: 100%;
+    text-align: center;
+    height: 40px;
+    padding-top: 8px ;
+    
+}
+.product-show-section .product .product-show > .quick-view2 {
+    background-color: #1558E5;
+    color: white;
+    width: 255px;
+    text-align: center;
+    height: 40px;
+    padding-top: 8px ;
+    margin-left: 1px;
+}
+.product-show-section .product .product-info {
+    padding-top: 50px;
+    padding-left: 20px;
+}
+.product-show-section .product .product-info .price {
+    padding-top: 20px;
+    gap: 20px;
+    position: relative;
+}
+.product-show-section .product .product-info .price > span {
+    background-color:red;
+    color: white;
+    border-radius: 50%;
+    padding : 12px;
+    height: 48px;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    margin-bottom: 6px;
+    margin-right: 6px;
+} 
+.product-show-section .product .product-info .product-category {
+    font-size: 12px;
+    color: grey;
+}
+.product-show-section .product .product-info .product-name{
+    margin-bottom: 10px;
+}
+.product-show-section .product .product-info .price :where(.current ,.discount) {
+    padding-top: 10px;
+    font-size: 18px;
+}
+.product-show-section .product .product-info .price .discount p {
+    text-decoration: line-through;
+}

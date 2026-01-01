@@ -1,0 +1,139 @@
+footer {display: block;}
+.site-footer {
+    border-top-color: #1558e5;
+}
+.footer-subscribe {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+.footer-subscribe {
+    background-color: #212121;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-image: url('http://digitek.themejr.net/home1/wp-content/uploads/sites/2/2023/05/newsbg-1.webp');
+    background-size: cover;
+}
+.container .subscribe-wrap > *{
+    color: white;
+}
+.mc4wp-form-fields input:not(input[type="checkbox"]) {
+    padding-left: 1rem;
+    height: 50px;
+}
+.footer-subscribe input[type="email"] {
+    color: #545454;
+    background-color: #ffffff;
+}
+input[type="email"] {
+    border-top-width: 1px;
+  border-bottom-width: 1px;
+  border-left-width: 1px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-color: #e9e9e9;
+  display: block;
+  line-height: 2;
+  padding: 6px 12px;
+    padding-left: 12px;
+  height: 42px;
+  width: 80%;
+}
+input {
+    overflow: visible;
+}
+.footer-subscribe p {
+    color: #ffffff;
+}
+.overlay-form .mc4wp-form-fields [type="submit"] {
+    box-shadow: none;
+    margin: 4px;
+    padding: 12px 15px;
+    height: 42px;
+    position: absolute;
+    right: 0;
+    top: 0;
+    margin-right: 134px;
+}
+.mc4wp-form-fields input:not(input[type="checkbox"]){
+    padding-left: 1rem;
+}
+.footer-subscribe [type="submit"] {
+    color: #ffffff;
+    background-color: #1558e5;
+    border: #ffffff;
+}
+.site-footer .footer-main {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+}
+.site-footer .footer-main, .site-footer .footer-categories {
+    background-color: #1e1e1e;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-image: url('http://digitek.themejr.net/home1/wp-content/uploads/sites/2/2023/05/footer-bg.webp');
+    background-size: cover;
+}
+.footer-main :where(p ,span) {
+    color: #ffffff;
+}
+.about-us > li > span:first-child {
+    padding-right: 14px;
+}
+.about-us > li {
+    position: relative;
+    margin-top: 20px;
+}
+.about-us > li > span:last-child {
+    padding-bottom: 4px;
+    position: absolute;
+    top: 0;
+    margin-top: 4px;
+} 
+.widget_custom_html {
+    margin-top: 10px;
+}
+.widget-title{
+    color: #ffffff;
+    font-size: 26px;
+}
+.custom-html-widget ul{
+    margin-top: 20px;
+    padding-left: 0;
+}
+
+.custom-html-widget ul > li {
+    margin-top: 22px;
+}
+.custom-html-widget ul > li > a {
+    color: #ffffff;
+    text-decoration: none;
+}
+.footer-widget .textwidget > p{
+    padding-top: 10px;
+}
+.footer-widget .textwidget > p > a  > img{
+    margin-top: 30px;
+}
+.digitek-social-links-widget .digitek-social > a > i {
+    padding-right: 20px;
+}
+.footer-copyright {
+    border-top-width: 1px;
+    border-top-style: solid;
+    border-top-color: #333333;
+    background-color: #333333;
+}
+.footer-copyright.copyright-centered .copyright-wrap > div:last-child {
+    margin-bottom: 15px;
+}
+.footer-copyright.copyright-centered .copyright-wrap > div {
+    display: flex;
+    flex: 0 0 100%;
+    max-width: 100%;
+    justify-content: center;
+}
+.footer-copyright .text-left {
+    color: #ffffff;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce</title>
+    <link rel="stylesheet" href="./navbar.component.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Rubik:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="navbar container" style="overflow: hidden;">
+    <div class="info d-flex justify-content-between" style="width: 100%;">
+        <p style="padding-top: 1px;">Enjoy a safe, convenient shopping experience.</p>
+        <div class="right-side d-flex">
+            <div class="language">
+                <ul>
+                    <li>
+                        <div class="d-flex english">
+                            <p style="padding-top: 1px;">English</p>
+                            <span class="material-symbols-outlined">expand_more</span>
+                        </div>
+                        <ul>
+                            <li><p>French</p></li>
+                            <li><p>Arabic</p></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            <div class="currency">
+                <ul>
+                    <li>
+                        <div class="usd d-flex">
+                            <p style="padding-top: 1px;">USD</p>
+                            <span class="material-symbols-outlined">expand_more</span>
+                        </div>
+                        <ul>
+                            <li><p>EUR</p></li>
+                            <li><p>RUB</p></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            <div class="phone">
+                <ul>
+                    <li class="d-flex">
+                        <span class="material-symbols-outlined" style="padding-right: 10px;">call</span>
+                        <p style="padding-top: 1px;">+(585) 123 4567</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="header d-flex justify-content-between" style="width: 100%;">
+        <div class="logo">
+            <a routerLink="/home">
+                <img src="../../../assets/home/logo.png" alt="" height="45" width="210">
+            </a>
+        </div>
+        <div class="search-bar d-flex">
+            <div class="categories">
+                <div class="search-categories">
+                    <select name="product_cat" class="categories-filter">
+                        <option value="">All Categories</option>
+                        <option class="level-0" value="sporting-goods">Cameras &amp; Photos</option>
+                        <option class="level-0" value="computers">Computers &amp; Laptop</option>
+                        <option class="level-0" value="electronics">Electronics</option>
+                        <option class="level-0" value="home-appliances">Home Appliances</option>
+                        <option class="level-0" value="phones-tablets">Phones &amp; Tablets</option>
+                        <option class="level-0" value="smartwatches-fitness">Smartwatches &amp; Fitness</option>
+                        <option class="level-0" value="video-audio">Video &amp; Audio</option>
+                        <option class="level-0" value="video-games">Video Games</option>
+                    </select>
+                </div>
+            </div>
+            <input type="text" placeholder="Search for products, categories, brands, sku..." style="padding-left: 20px;"/>
+            <div class="search-icon">
+                <span class="material-symbols-outlined" style="padding-right: 10px;">search</span>
+            </div>
+        </div>
+        <div class="header-col d-flex">
+            <div class="account">
+                <span class="material-symbols-outlined" style="padding-right: 10px;">person</span>
+                <p>{{user.name}}</p>
+                <ul class="dropdown-list" style="padding-bottom: 10px;z-index: 1;padding-left:10px;padding-right: 60px;box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);list-style: none; position: absolute; margin-right: 20px; right: 0;">
+                    <li style="padding-top: 10px;">
+                      <div style="display: flex; align-items: center;cursor: pointer;" (click) ="logout()" >
+                        <span class="material-symbols-outlined" style="padding-right: 5px;">exit_to_app</span>
+                        <span>Logout</span>
+                      </div>
+                    </li>
+                    <li style="padding-top: 10px;">
+                      <div style="display: flex; align-items: center;cursor: pointer;">
+                        <span class="material-symbols-outlined" style="padding-right: 5px;">settings</span>
+                        <span>Settings</span>
+                      </div>
+                    </li>
+                </ul>                  
+            </div>
+            <div class="wishlist">
+                <div class="count">
+                    <p>0</p>
+                    <span class="material-symbols-outlined" style="padding-right: 10px;">favorite</span>
+                </div>
+                <p>Wishlist</p>
+            </div>
+            <div class="cart" >
+                <div class="count">
+                    <p>{{cartList.length}}</p>
+                    <span class="material-symbols-outlined" style="padding-right: 10px;">shopping_cart</span>
+                </div>
+                <p>Cart</p>
+            </div>
+        </div>
+    </div>
+    <div class="navigation-bar d-flex">
+        <div class="shopby-categories d-flex justify-content-between">
+            <p>Shopping By Categories</p>
+            <span class="material-symbols-outlined">menu</span>
+        </div>
+        <div class="nav-area">
+            <ul class="d-flex justify-content-between" style="padding-top: 10px;margin-left: 50px;">
+                <li><p>Home</p></li>
+                <li>
+                    <a routerLink="">
+                        <div class="products-nav d-flex">
+                            <p>Products</p>
+                            <span class="material-symbols-outlined">expand_more</span>
+                        </div>
+                    </a>
+                </li>
+                <li>
+                    <a routerLink="">
+                        <div class="categories-nav d-flex">
+                            <p>Categories</p>
+                            <span class="material-symbols-outlined">expand_more</span>
+                        </div>
+                    </a>
+                </li>
+                <li><p>About Us</p></li>
+                <li><p>Contact Us</p></li>
+            </ul>
+        </div>
+    </div>
+</div>    
+</body>
+</html>

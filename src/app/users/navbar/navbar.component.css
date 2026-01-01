@@ -1,0 +1,89 @@
+.right-side ul {
+    list-style: none;
+}
+.right-side ul >li > ul {
+    position: absolute;
+    display: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding-left: 0;width: 150px;padding-top: 10px;
+}
+.right-side ul >li > ul > li {
+    margin-left: 20px;
+}
+.language ul li:hover > ul ,.currency ul li:hover > ul {
+    display: block;
+}
+.categories .search-categories .categories-filter {
+    height: 44px;
+    width: 142px;
+    border: 1px solid lightgrey;
+    color: grey;
+    padding-left: 10px;
+}
+.search-bar input:focus {
+    outline: none;
+}
+.categories .search-categories .categories-filter:focus {
+    border: 1px solid lightgrey;
+    outline: none;
+}
+.search-bar >input {
+    height: 44px;
+    width: 375.5px;
+    border: 1px solid lightgrey;
+}
+.search-bar .search-icon {
+    height: 44px;
+    border: 1px solid lightgrey;
+    width: 58px;
+    padding-top: 10px;
+    padding-left: 16px;
+    color: blue;
+}
+.header .header-col {
+    gap:20px;
+}
+.header .header-col >div {
+    text-align: center;
+}
+.header .header-col >div > span {
+    padding-left: 10px;
+}
+.cart .count  , .wishlist .count {
+    text-align: center;
+}
+.wishlist .count > p {
+    background-color: blue;
+    border-radius: 50%;
+    width: 20px;
+    color: white;
+    position: absolute;
+    margin-left: 25px;top: 0;margin-top: 50px;
+}
+.cart .count > p {
+    background-color: #1558E5;
+    border-radius: 50%;
+    width: 20px;
+    color: white;
+    position: absolute;
+    margin-left: 15px;top: 0;margin-top: 50px;
+}
+.navigation-bar .shopby-categories {
+    font-size: 16px;
+    font-weight:500;
+    background-color: #1558E5;
+    color: white;
+    height: 44px;
+    padding: 10px;
+    width: 260px;
+}
+.navigation-bar .nav-area ul {
+    list-style: none;
+}
+.navigation-bar .nav-area {
+    width: 600px;
+}
+.navigation-bar .nav-area li a  {
+    text-decoration: none;
+    color: black;
+}
